@@ -1,4 +1,4 @@
-Welcome to the MementoNamedays wiki!
+Welcome to the Memento Namedays wiki!
 
 Memento Namedays is a modern namedays app for Android. This repository contains the source code of Memento Namedays.
 
