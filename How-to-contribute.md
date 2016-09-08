@@ -19,9 +19,14 @@ The repo contains two main branches:
 2. Make any modifications required. 
 3. When done, open a PR of that branch against develop. 
 
-Make sure to consider testing the code you push. 
+
+### Things to consider 
+
+_Consider testing the code you push._ Of course there are some things that cannot be Tested either because of an external source (Android framework, libs etc) or because the class might not have been designed for testing when it was written (refactoring PRs more than welcome 😜 ). Most of the cases though you should write tests for your classes so that future contributors know how to your class and not break the existing behavior of the code.
  
-Do not create huge PRs. If a PR grows big, make sure to create a new branch with those changes, and create a PR against your initial `feature` branch. The bigger the PR, the less chances of it getting merged on time.
+_Do not create huge PRs._ If a PR grows big, make sure to create a new branch with those changes, and create a PR against your initial `feature` branch. The bigger the PR, the less chances of it getting merged on time.
+
+_Keep your commit messages short and descriptive._ A good guide on [How to Write a Git Commit Message](http://chris.beams.io/posts/git-commit/) can be found here and I strongly encourage you to use that conventions.
 
 ## Reporting Issues
 In case you found a bug in the app, or some bits in the code base that can cause issues, you can open an Issue so that someone can fix it. If it is a bug, make sure to write down all the steps it took to replicate it and (if possible) add a GIF showcasing the bug.
