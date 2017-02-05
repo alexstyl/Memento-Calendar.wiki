@@ -1,17 +1,9 @@
+### Quick setup
 1. Download or clone repo
-2. In the projects top directory (same as the `README.md` file) create a `secret.gradle` file.
-3. Inside that Gradle file, add your Crashlytics and Android vending API keys like so: 
-```
-ext {
-    crashlyticsKey = "Your Crashlytics key here"
-    androidVendingKey = "Your Android vending key here"
-}
-```
- Rebuild the project and you are good to go 👍 
+2. Rename `secrets.gradle.sample` to `secrets.gradle`
+3. Rebuild the project and you are good to go 👍 
 
+### What is the secret.gradle
+The `secrets.gradle` contains a list of all secret credentials to the project used by the libraries used. If it is not in its place, the project will fail to build. Because of that, you can just rename the sample file removing the `.sample` bit and you are good to go.
 
-
-
-### Code Style Settings
-
-Please note that the project is using [Novoda's Code Styles](https://github.com/novoda/novoda/tree/master/ide-settings/intellij). If you are planning of making a PR in the repo, you should be using that guidelines in order to avoid such conflicts.
+You don't have to worry about it for opening PRs and doing modifications to the project though.
