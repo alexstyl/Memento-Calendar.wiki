@@ -38,6 +38,6 @@ Similarly to how namedays can be either static (same date for every year) or dyn
 Just open the corresponding JSON file in `raw/xx_namedays.json` and append the missing nameday(s).
 
 ### Supplying the namedays
-You can still contribute namedays without knowing how to code. If you have some source of namedays (preferably in a easily computer-read format, such as JSON or excel), you can either [reach out to me](https://github.com/alexstyl/Memento-Calendar/wiki/Contacting-the-dev) or open an issue here in Github with the namedays you would like to be added :)
+You can still contribute namedays without knowing how to code. If you have some source of namedays (preferably in a easily computer-read format, such as JSON or excel), you can either [reach out to me](https://github.com/alexstyl/Memento-Calendar/wiki/Contacting-the-dev) or open an issue here in Github with the namedays you would like to be added.
 
 [1] A list of all Android supported locales and their country codes can be found [here](https://web.archive.org/web/20120814113314/http://colincooper.net/blog/2011/02/17/android-supported-language-and-locales/)
